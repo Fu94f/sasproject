@@ -201,14 +201,32 @@ nav {
 .awards__row{
     width: 100%;
     display: grid;
-    grid-template-columns:3fr 2fr 2fr 2fr ;
+    grid-template-columns:3fr 2fr 2fr 1fr ;
     grid-template-rows: 4fr 4fr;
-    column-gap:30px ;
+    gap:30px ;
+    
+
+
 }
+
+.box__3{
+    width: 75%;
+    font-size: 16px;
+}
+
+.box__4{
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+
+
 
 
 footer{
     max-width: 1109px;
+    min-height: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -221,11 +239,19 @@ footer{
       background-image: url(/images/Logo.svg);
     }
     
-    .footer__list{
+    .footer__list-container{
         display: flex;
-        flex-direction: row;
+        align-content: flex-end;
+        gap: 30px;
 
-}
+        .footer_list{
+            display: flex;
+            gap: 15px;
+        }
+        
+
+    }
+
     .list__item{
             list-style: none;
         
@@ -233,7 +259,7 @@ footer{
 
         .list__link{
             text-decoration: none;
-            font-size: 18px;
+            font-size: 19px;
             font-weight: bold;
             color: #111111;
 
