@@ -1,2 +1,9 @@
+@mixin column-container{
+    max-width: 1109px;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    margin: 30px;
 
+}
 

@@ -1,11 +1,11 @@
+@use'variables';
+@use'mixin';
+
 @import"layouts";
 
 .intro{
-    max-width: 1109px;
-    display: flex;
-    justify-content: space-between;
-    padding: 30px;
-    margin:30px;
+   @include mixin.column-container;
+
 
     &__column{
         display: flex;

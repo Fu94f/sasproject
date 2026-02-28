@@ -1,22 +1,16 @@
 @use 'variables';
+@use 'mixin';
 
 @import"layouts";
 
 .contacts__heading{  
-    max-width: 1109px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding: 30px;
-    margin: 30px;
+    @include mixin.column-container;
     
     /*
     display: grid;
     grid-template-columns: 2fr 2fr;
     gap: 40px;*/
     
-
-
     
     .contacts__text{
         display: flex;

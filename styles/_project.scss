@@ -1,12 +1,10 @@
 @use'variables';
+@use'mixin';
 
 @import"layouts";
 
 .heading{
-    max-width: 1109px;
-    display: grid;
-    grid-template-columns: 3fr 1fr;
-    gap: 20px;
+  @include mixin.column-container;
     
 
     .heading__text__container{
