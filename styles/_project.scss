@@ -1,4 +1,6 @@
-@import 'layouts';
+@use'variables';
+
+@import"layouts";
 
 .heading{
     max-width: 1109px;
@@ -52,11 +54,11 @@
     text-wrap: nowrap;
     
     .label{
-        color: #979797;
+        color: variables.$second-color;
     }
 
     .result{
-        color:#111111 ;
+        color:variables.$main-color;;
 
     }
 
@@ -90,7 +92,7 @@
     width: 100%;
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 40px;
 
     .img-small{
         width: 350px;

@@ -1,4 +1,4 @@
-
+@import"layouts";
 
 .intro{
     max-width: 1109px;
@@ -7,52 +7,55 @@
     padding: 30px;
     margin:30px;
 
-    .intro__column{
+    &__column{
         display: flex;
         flex-direction:column;
+    
+       &--left{
+          max-width: 635px;
+          min-height: 191px;
     }
-    .column__left{
-        max-width: 635px;
-        min-height: 191px;
-    }
-    .column__right{
-        display: flex;
-        justify-content: flex-end;
-        font-size: 18px;
-        font-style: italic;
-        color: #979797;
+        &--right{
+          display: flex;
+          justify-content: flex-end;
+          font-size: 18px;
+          font-style: italic;
+         color: #979797;
 
-        .border{
-            border: 2px solid #979797;
-            width: 30px;
+           .border{
+              border: 2px solid #979797;
+              width: 30px;
+            }
         }
     }
-}
 
- .intro__title {
-    font-size: 22px;
-    font-weight: bold;
-    color:#4A4FF2;
-}
-
- .intro__maintitle{
-    font-size: 40px;
-    font-weight: bold;
-    line-height: 60px;
-
-    span{
-        color: #4A4FF2;
+    &__title {
+       font-size: 22px;
+       font-weight: bold;
+       color:#4A4FF2;
     }
+
+    &__maintitle{
+       font-size: 40px;
+       font-weight: bold;
+       line-height: 60px;
+
+       span{
+          color: #4A4FF2;
+        }
+    }   
+    
+    
 }
 
 
 .pictures{
-  max-width: 1109px;
-  margin: 30px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  padding: 30px ;
+    max-width: 1109px;
+    margin: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px ;
 
     &__column{ 
         height: 1960px;

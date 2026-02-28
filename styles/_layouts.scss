@@ -1,4 +1,4 @@
-
+@use'variables';
 
 body{
     margin:0 auto;
@@ -40,14 +40,15 @@ nav {
             text-decoration: none;
             font-size: 18px;
             font-weight: bold;
-            color: #111111;
-
+            color:variables.$main-color;
+        
+            a:hover{
+             color:variables.$third-color;
+            }
+        
         }
 
-        a:hover{
-        color: #4A4FF2;
-       }
-
+          
     }
 
 }
@@ -74,7 +75,7 @@ footer{
         align-content: flex-end;
         gap: 30px;
 
-        .footer_list{
+        .footer__list{
             display: flex;
             gap: 15px;
         }
@@ -91,12 +92,12 @@ footer{
             text-decoration: none;
             font-size: 19px;
             font-weight: bold;
-            color: #111111;
+            color:variables.$main-color;
 
         }
 
         a:hover{
-              color: #4A4FF2;
+              color:variables.$third-color;
     }
         
     
