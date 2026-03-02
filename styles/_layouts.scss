@@ -53,6 +53,7 @@ section{
 .footer{
     @include mixin.column-container;
     min-height: 20px;
+    
  
     &__logo{
       width: 90px;
