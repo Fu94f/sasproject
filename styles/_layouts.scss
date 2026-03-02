@@ -15,7 +15,7 @@ section{
 /*nav bar*/
 
 .nav{
-    @include mixin.column-container;
+      @include mixin.column-container;
 
     &__logo{
       width: 90px;
@@ -24,8 +24,7 @@ section{
     }
 
     &__list{
-        display: flex;
-        flex-direction: row;
+       @include mixin.flex;
         gap: 29px; 
 
     }    
@@ -51,9 +50,9 @@ section{
 /*FOOTER*/
 
 .footer{
-    @include mixin.column-container;
+      @include mixin.column-container;
     min-height: 20px;
-    
+    padding: 30px;
  
     &__logo{
       width: 90px;
@@ -62,8 +61,7 @@ section{
     }
     
     &__content{
-        display: flex;
-        align-content: flex-end;
+        @include mixin.flex;
         gap: 30px;
     }    
 

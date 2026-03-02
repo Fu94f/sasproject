@@ -1,6 +1,5 @@
 @use'variables';
 @use'mixin';
-
 @import"layouts";
 
 .project__intro{
@@ -9,9 +8,7 @@
 
     &-containter{ 
         width:60%;
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-start;
+        @include mixin.flex($flex-direction:column);
         margin:0;
         padding:0;
 
@@ -71,8 +68,7 @@
 
     .project__img{
         width: 100%;
-        display: flex;
-        align-items: center;
+        @include mixin.flex;
         gap: 40px;
 
         &--small{

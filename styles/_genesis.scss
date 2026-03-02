@@ -4,25 +4,24 @@
 @import"layouts";
 
 .intro{
-   @include mixin.column-container;
-
+    @include mixin.column-container;
 
     &__column{
-        display: flex;
-        flex-direction:column;
+        @include mixin.flex($flex-direction:column,$align:flex-start);
+ 
     
        &--left{
           max-width: 635px;
           min-height: 191px;
-    }
+        }
+
         &--right{
-          display: flex;
-          justify-content: flex-end;
+          @include mixin.flex($flex-direction:column,$justify:flex-end,$align:flex-start);
           font-size: 18px;
           font-style: italic;
-         color: #979797;
+          color: #979797;
 
-            border{
+            .border{
               border: 2px solid #979797;
               width: 30px;
             }
@@ -61,8 +60,7 @@
 
     &__column{ 
         height: 1960px;
-        display: flex;
-        flex-direction: column;
+        @include mixin.flex($flex-direction:column);
         flex-wrap: wrap;
         gap: 20px;
        
@@ -83,12 +81,9 @@
     padding: 30px;
 
     &__container{
-       display: flex;
-       justify-content: space-between;
-       align-items: center;
+        @include mixin.flex($justify:space-between,);
     }
        
-
     &__wrapper{
         max-width:635px ;
         min-height: 106px;
@@ -170,8 +165,7 @@
         }
 
         &--year{
-           display: flex;
-           justify-content: flex-end;
+            @include mixin.flex($justify:flex-end,$align:flex-start);
            font-size: 16px;
            color: variables.$main-color;
         }
