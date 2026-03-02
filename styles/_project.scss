@@ -3,101 +3,97 @@
 
 @import"layouts";
 
-.heading{
-  @include mixin.column-container;
-    
+.project__intro{
+    @include mixin.column-container;
+    align-items: center;
 
-    .heading__text__container{
-        width: 80%;
+    &-containter{ 
+        width:60%;
         display: flex;
         flex-direction: column;
         justify-content: flex-start;
-        margin: 0;
-        padding: 0;
+        margin:0;
+        padding:0;
 
-
-        title{
+        .project__intro-title{
             font-size: 40px;
             font-weight: bold;
             line-height: 55px;
-
         }
 
-        .paragraph{
+        .project__intro-text{
             font-size: 18px;
             line-height:26px;
-
+            color:variables.$second-color;
         }
     }
         
+    .project__table {
+       max-width: 600px;
   
-
-}
-
-.project__table {
-    max-width: 600px;
+       .project__row{
+            display: grid;
+            grid-template-columns: 160px 1fr;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            gap: 30px;
+            border-bottom: 1px solid #D8D8D8;
+            text-wrap: nowrap;
     
+            .project__label{
+                color: variables.$second-color;
+            }
 
- 
-  
-  .row{
-    display: grid;
-    grid-template-columns: 160px 1fr;
-    align-items: center;
-    font-size: 18px;
-    font-weight: bold;
-    gap: 30px;
-
-    border-bottom: 1px solid #D8D8D8;
-    text-wrap: nowrap;
-    
-    .label{
-        color: variables.$second-color;
-    }
-
-    .result{
-        color:variables.$main-color;;
-
-    }
-
-  }
-
+            .project__result{
+                color:variables.$main-color;
+            }
+        }
+    } 
 }
-
 
 .project__pictures{
     max-width: 1109px;
 
-    .img-large{
+    &--large{
         width: 100%;
         object-fit: cover;
         padding: 30px;
-
-    }
-    
-    
-}
-
-.projects_description{
-    max-width: 1109px;
-    margin: 30px 0 30px 0;
-    font-size: 16px;
-    line-height: 26px;
-    
-}
-
-.project_pictures{
-    width: 100%;
-    display: flex;
-    align-items: center;
-    gap: 40px;
-
-    .img-small{
-        width: 350px;
-        height: 400px;
-        object-fit: cover;
-
-
     }
 
+    &-description{
+        max-width: 1109px;
+        margin: 30px 0 30px 0;
+        font-size: 16px;
+        font-weight: lighter;
+        line-height: 26px;
+    }
+
+    .project__img{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+
+        &--small{
+          width: 350px;
+          height: 400px;
+          object-fit: cover;
+        }
+    }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
