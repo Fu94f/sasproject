@@ -22,7 +22,7 @@
           font-style: italic;
          color: #979797;
 
-           .border{
+           &--border{
               border: 2px solid #979797;
               width: 30px;
             }
@@ -48,6 +48,7 @@
     
 }
 
+/*PICTURES*/
 
 .pictures{
     max-width: 1109px;
@@ -64,7 +65,7 @@
         flex-wrap: wrap;
         gap: 20px;
        
-        .img{
+        &--img{
             width: 100%;
             height: 100%;
             object-fit: cover;
@@ -73,76 +74,111 @@
     }
 }
 
-.text{
+/*SERVICES*/
+
+.services{
     max-width: 1109px;
     margin: 30px;
     padding: 30px;
 
-}
+    &__container{
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+    }
+       
 
-.text__container{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    
-}
+    &__wrapper{
+        max-width:635px ;
+        min-height: 106px;
+    }  
 
-.text__wrapper{
-    max-width:635px ;
-    min-height: 106px;
-    
-
-}
-.text__p{
+    &__text{
         font-size: 28px;
         line-height: 38px;
         font-weight: bold;
         color: #111111;
     }
 
-    .text__list__column{
-        list-style: none;
-        line-height: 30px;
+    &__list{
+      list-style: none;
+      line-height: 30px;
+    }
 
-        a{
-            text-decoration: none;
-            font-size: 18px;
-            color: #979797;
+    &__link{
+      text-decoration: none;
+      font-size: 18px;
+      color: #979797;
+   
+        &:hover{
+          color: #4A4FF2;
         }
     }
+}
+
+/*AWARDS*/
 
 .awards{
     max-width: 1109px;
     margin: 30px;
     padding: 30px;
 
-}
+    &__border{
+       border-top: 2px solid #979797;
+       max-width: 1109px;
+       padding: 20px;
+    }
 
-.awards__border{
-    border-top: 2px solid #979797;
-    max-width: 1109px;
-    padding: 20px;
-
-}
-
-.awards__row{
-    width: 100%;
-    display: grid;
-    grid-template-columns:3fr 2fr 2fr 1fr ;
-    grid-template-rows: 4fr 4fr;
-    gap:30px ;
+    &__row{
+       width: 100%;
+       display: grid;
+       grid-template-columns:3fr 2fr 2fr 1fr ;
+       grid-template-rows: 4fr 4fr;
+       gap:30px ;
     
+    }
+ 
+   
+    &__box{
+        font-family: variables.$font;
 
+        &--category{
+           font-size: 22px;
+           font-weight: bold;
+           color: variables.$main-color;
 
+        }
+
+        &--prize{
+           font-size: 18px;
+           font-weight: bold;
+           color: variables.$main-color;
+        }
+
+        &--description{
+          width: 75%;
+          font-size: 16px;
+
+            &-title{
+             color:variables.$main-color;
+            }
+
+            &-text{
+             color:variables.$second-color;
+            }
+        }
+
+        &--year{
+           display: flex;
+           justify-content: flex-end;
+           font-size: 16px;
+           color: variables.$main-color;
+        }
+    }
 }
 
-.box__3{
-    width: 75%;
-    font-size: 16px;
-}
 
-.box__4{
-    display: flex;
-    justify-content: flex-end;
-}
+
+
+
 

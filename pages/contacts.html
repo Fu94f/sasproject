@@ -11,76 +11,71 @@
     <link rel="stylesheet" href="/styles/index.css">
     <title>Document</title>
 </head>
-<body><header>
-        <nav>
-            <div class="nav__logo-container"> 
-                <a href="/index.html" class="nav_logo-link link"><div class="logo"></div></a>
+<body>
+    <header>
+        <nav class="nav">
+            <div class="nav__logo"> 
+                <a href="/index.html" class="nav__logo-link link"><div class=" nav__logo"></div></a>
             </div>
             <ul class="nav__list">
-                <li class="list__item"><a href="/pages/projects.html" class="list__link link">Projects</a></li>
-                <li class="list__item"><a href="/pages/contacts.html" class="list__link link">Contacts</a></li>   
+                <li class="nav__item"><a href="/pages/projects.html" class="nav__link">Projects</a></li>
+                <li class="nav__item"><a href="/pages/contacts.html" class="nav__link">Contacts</a></li>   
             </ul>
         </nav>
     </header>
     <main>
         <div class="contacts__heading">
-            <div class="contacts__text">
+            <div class="contacts__content">
                 <div>
                     <h1 class="contacts_title">Full set of great features to make you product fresh</h1>
                 </div>
                 <div>
-                    <p class="contacts__p">Our favorite brands are our friends! We help them to achieve their goals, they help us to stay sharp.</p>
+                    <p class="contacts__description">Our favorite brands are our friends! We help them to achieve their goals, they help us to stay sharp.</p>
                 </div>
             </div>
             <div class="contacts__form">
-                <form action="submit" >
+                <form action="#" class="form">
                     <div class="form__row">
-                       <label for="name">Name</label>
-                        <input type="text" id="name" name="name" placeholder="" required>
+                       <label class="form__label" for="name">Name</label>
+                        <input class="form__input" type="text" id="name" name="name" placeholder="" required>
                     </div>
                     <div class="form__row">
-                        <label for="email">Email</label>
-                        <input type="text" id="email" name="email" placeholder="" required>
+                        <label class="form__label" for="email">Email</label>
+                        <input class="form__input" type="text" id="email" name="email" placeholder="" required>
                     </div>
                     <div class="form__row">
-                        <label for="text">Message</label>
-                        <textarea name="message" id="message" placeholder="" rows="1"></textarea>
+                        <label class="form__label" for="text">Message</label>
+                        <textarea class="form__textarea"  name="message" id="message" placeholder="" rows="1"></textarea>
                     </div>
                     <div> 
-                        <button type="submit">Submit</button>
+                        <button class="form__button" type="submit">Submit</button>
                     </div>
 
                 </form>
 
             </div>
         </div>
-         <div class="contacts__img-container">
-            <img src="/images/Map.png" alt="map" title="map" class="img_map">
+         <div class="contacts__map">
+            <img src="/images/Map.png" alt="map" title="map" class="contacts__map-img">
         </div>
 
     </main>
-
-
-
-    <footer>
-        <div class="footer__logo-container"> 
-            <div class="footer__logo-wrapper"> 
-                <a href="" class="footer_logo-link link"><div class="logo"></div></a>
-            </div>
+    <footer class="footer">
+      <div class="footer__logo"> 
+            <a href="/index.html" class="footer__logo-link"><div class=" footer__logo"></div></a>
         </div>
-        <div class="footer__list-container">
-            <ul class="footer_list">
-               <li class="list__item"><a href="/pages/projects.html" class="list__link">Projects</a></li>
-               <li class="list__item" ><a href="/pages/contacts.html" class="list__link">Contacts</a></li>
+        <div class="footer__content">
+            <ul class="footer__list">
+               <li class="footer__item"><a href="/pages/projects.html" class="footer__link">Projects</a></li>
+               <li class="footer__item"><a href="/pages/contacts.html" class="footer__link">Contacts</a></li>
             </ul>
-            <ul class="footer_list">
-                <li class="list__item"><a href="#" class="list__link"><i class="fa-solid fa-basketball"></i></a></li>
-                <li class="list__item"><a href="#" class="list__link"><i class="fa-brands fa-instagram"></i></a></li>
-                <li class="list__item"><a href="#" class="list__link"><i class="fa-brands fa-twitter"></i></a></li>
+            <ul class="footer__list">
+                <li class="footer__item"><a href="#" class="footer__link"><i class="fa-solid fa-basketball"></i></a></li>
+                <li class="footer__item"><a href="#" class="footer__link"><i class="fa-brands fa-instagram"></i></a></li>
+                <li class="footer__item"><a href="#" class="footer__link"><i class="fa-brands fa-twitter"></i></a></li>
              </ul>
         </div>
         
     </footer>
-    
 </body>
 </html>
